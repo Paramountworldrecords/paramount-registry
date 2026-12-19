@@ -54,11 +54,8 @@ const isHome = Astro.url.pathname === "/" || Astro.url.pathname === "/index.html
 					<a href="/faq">FAQ</a>
 				</div>
 			</details>
-		</nav>
-
-		<div class="header-actions">
 			<a href="/register" class="auth-link">Register</a>
-		</div>
+		</nav>
 	</div>
 </header>
 
@@ -144,7 +141,7 @@ const isHome = Astro.url.pathname === "/" || Astro.url.pathname === "/index.html
 		align-items: center;
 		justify-content: flex-start;
 		flex-wrap: wrap;
-		column-gap: 1.35rem;
+		column-gap: 1rem;
 		row-gap: 0.55rem;
 		min-height: 2.25rem;
 		min-width: 0;
@@ -204,14 +201,8 @@ const isHome = Astro.url.pathname === "/" || Astro.url.pathname === "/index.html
 		}
 	}
 
-	.header-actions {
-		display: flex;
-		align-items: center;
-		justify-content: flex-end;
-		gap: 0.6rem;
-		flex-shrink: 0;
-		margin-left: auto;
-		min-height: 2.25rem;
+	.site-header-redesign .top-nav .auth-link {
+		margin-left: 0.15rem;
 	}
 
 	.nav-pill {
@@ -322,12 +313,6 @@ const isHome = Astro.url.pathname === "/" || Astro.url.pathname === "/index.html
 			flex: none;
 			width: 100%;
 			column-gap: 1rem;
-		}
-
-		.header-actions {
-			margin-left: 0;
-			width: 100%;
-			justify-content: flex-start;
 		}
 	}
 </style>
