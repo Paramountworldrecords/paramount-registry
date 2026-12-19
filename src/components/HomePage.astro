@@ -39,7 +39,7 @@ const whatsappHref = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
 
 		<div class="container hero-content" data-reveal>
 			<div class="hero-mist" aria-hidden="true"></div>
-			<p class="hero-kicker">Independent record &amp; Training authority</p>
+			<p class="hero-kicker">India’s premier independent record and training authority—specialising in world record adjudication, hospital and corporate programs, outbound experiential learning, and leadership training.</p>
 			<h1>
 				Recognize extraordinary performance with verified standards<span class="stoplight" aria-hidden="true">.</span>
 			</h1>
@@ -97,6 +97,29 @@ const whatsappHref = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
 						</article>
 					))
 				}
+				<article class="service-card service-card--categories panel">
+					<h3>Record Categories</h3>
+					<ul class="record-category-list">
+						<li>Food, Drink &amp; Culinary Arts</li>
+						<li>Music, Dance &amp; Performing Arts</li>
+						<li>Literature, Writing &amp; Publishing</li>
+						<li>Education, Memory &amp; Mental Math</li>
+						<li>Fashion, Beauty &amp; Lifestyle</li>
+						<li>Spirituality &amp; Yoga</li>
+						<li>AI, Robotics &amp; Internet Tech</li>
+						<li>Agriculture, Farming &amp; Environment</li>
+						<li>Travel, Expeditions &amp; Transport</li>
+						<li>Architecture, Engineering &amp; Structures</li>
+						<li>Animals &amp; Nature</li>
+						<li>Philanthropy &amp; Social Impact</li>
+						<li>Human Body, Strength &amp; Stunts</li>
+						<li>Collections &amp; Antiques</li>
+						<li>Games &amp; Entertainment</li>
+					</ul>
+					<p class="record-category-note"><strong>Size &amp; Speed Buckets:</strong> Biggest, smallest, longest, shortest, heaviest, tallest, deepest, fastest, oldest, first.</p>
+					<p class="record-category-note"><strong>Participation &amp; Format:</strong> Mass/group attempts, onsite adjudication, virtual/online records.</p>
+					<p class="record-category-note"><strong>Demographics &amp; Entities:</strong> Kids/young achievers, specially abled/para categories, NGOs, government/public-sector initiatives.</p>
+				</article>
 			</div>
 		</div>
 	</section>
@@ -230,15 +253,17 @@ const whatsappHref = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
 
 	.hero-kicker {
 		display: inline-block;
-		margin: 0;
-		padding: 0.4rem 1rem;
+		margin: 0 auto;
+		max-width: 46rem;
+		padding: 0.7rem 1.15rem;
 		font-family: var(--font-label, "Plus Jakarta Sans", sans-serif);
-		font-size: 0.8125rem;
+		font-size: 0.95rem;
 		font-weight: 600;
-		letter-spacing: 0.02em;
+		line-height: 1.55;
+		letter-spacing: 0.01em;
 		text-transform: none;
 		border: 1px solid rgba(255, 255, 255, 0.45);
-		border-radius: 9999px;
+		border-radius: 1.25rem;
 		color: #ffffff;
 		background: rgba(15, 23, 42, 0.45);
 		backdrop-filter: blur(10px);
@@ -495,6 +520,49 @@ const whatsappHref = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
 		opacity: 1;
 		border-bottom-color: var(--accent-hover, #162456);
 		color: var(--accent-hover, #162456);
+	}
+
+	.service-card--categories {
+		grid-column: 1 / -1;
+	}
+
+	.record-category-list {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+		gap: 0.45rem 1.25rem;
+		margin: 1rem 0 0;
+		padding: 0;
+		list-style: none;
+	}
+
+	.record-category-list li {
+		position: relative;
+		padding-left: 1rem;
+		font-size: 0.92rem;
+		line-height: 1.5;
+		color: var(--text-secondary, #475569);
+	}
+
+	.record-category-list li::before {
+		content: "";
+		position: absolute;
+		left: 0;
+		top: 0.55em;
+		width: 0.4rem;
+		height: 0.4rem;
+		border-radius: 50%;
+		background: var(--accent, #1d2b6b);
+	}
+
+	.record-category-note {
+		margin: 0.85rem 0 0;
+		font-size: 0.92rem;
+		line-height: 1.6;
+		color: var(--text-secondary, #475569);
+	}
+
+	.record-category-note strong {
+		color: var(--text-primary, #0f172a);
 	}
 
 	.home-cta-band {

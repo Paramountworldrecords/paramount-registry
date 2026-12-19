@@ -40,6 +40,7 @@ const isHome = Astro.url.pathname === "/" || Astro.url.pathname === "/index.html
 			<a href={links.gallery}>Gallery</a>
 			<a href={links.experientialTraining}>Experiential Training</a>
 			<a href={links.contact}>Contact</a>
+			<a class="header-phone" href="tel:+917305397087">+91 73053 97087</a>
 			<details class="menu">
 				<summary>More</summary>
 				<div class="dropdown" role="menu" aria-label="More pages">
@@ -147,6 +148,10 @@ const isHome = Astro.url.pathname === "/" || Astro.url.pathname === "/index.html
 		row-gap: 0.55rem;
 		min-height: 2.25rem;
 		min-width: 0;
+	}
+
+	.site-header-redesign .header-phone {
+		white-space: nowrap;
 	}
 
 	.site-header-redesign .top-nav a,
